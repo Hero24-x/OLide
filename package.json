@@ -1,0 +1,55 @@
+{
+  "name": "olide",
+  "version": "1.0.0",
+  "description": "Professional IDE for OlChikiLang programming language",
+  "main": "main.js",
+  "homepage": "./",
+  "author": "Hero24-x",
+  "license": "MIT",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "electron": "electron .",
+    "dev": "concurrently \"npm start\" \"npm run electron\"",
+    "electron-dev": "electron-dev .",
+    "electron-build": "npm run build && electron-builder"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-icons": "^4.11.0",
+    "monaco-editor": "^0.44.0",
+    "@monaco-editor/react": "^4.5.0",
+    "axios": "^1.5.0",
+    "zustand": "^4.4.0",
+    "react-router-dom": "^6.16.0",
+    "electron-store": "^8.5.0",
+    "child_process": "^1.0.2",
+    "js-beautify": "^1.14.8",
+    "react-resizable-panels": "^0.0.59",
+    "lucide-react": "^0.263.0"
+  },
+  "devDependencies": {
+    "electron": "^26.0.0",
+    "electron-builder": "^24.6.4",
+    "react-scripts": "5.0.1",
+    "concurrently": "^8.2.1",
+    "tailwindcss": "^3.3.0",
+    "postcss": "^8.4.31",
+    "autoprefixer": "^10.4.16"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
