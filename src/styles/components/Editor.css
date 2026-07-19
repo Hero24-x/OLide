@@ -1,0 +1,69 @@
+.editor-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background-color: #1e1e1e;
+}
+
+.editor-tabs {
+  display: flex;
+  background-color: #2d2d30;
+  border-bottom: 1px solid #3e3e42;
+  overflow-x: auto;
+  height: 35px;
+}
+
+.editor-tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  background-color: #1e1e1e;
+  color: #858585;
+  border: none;
+  border-right: 1px solid #3e3e42;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.editor-tab:hover {
+  color: #d4d4d4;
+  background-color: #252526;
+}
+
+.editor-tab.active {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  border-bottom: 2px solid #007acc;
+}
+
+.close-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 3px;
+  transition: all 0.2s ease;
+}
+
+.close-tab:hover {
+  background-color: #3e3e42;
+}
+
+.editor-area {
+  flex: 1;
+  overflow: hidden;
+}
+
+.editor-area .monaco-editor {
+  border-radius: 0;
+}
